@@ -11,7 +11,7 @@ Dashboards interativos com o recorte do Paraná do Cadastro Nacional da Agricult
 
 ## Fonte
 
-MDA, Departamento de Cadastro Nacional da Agricultura Familiar, planilha pública mensal, recorte UF = PR. Base atual: setembro de 2026 (extraída em 01/10/2026).
+MDA, Departamento de Cadastro Nacional da Agricultura Familiar, planilha pública mensal, recorte UF = PR. Base mais recente: outubro de 2026 (extraída em 04/11/2026). Os dashboards trazem o histórico de junho a outubro de 2026 e os fechamentos de dezembro de 2025 e 2024, selecionáveis no topo da página.
 
 Regionais conforme tabela da Assessoria Estadual de Crédito Rural e Fundiário do IDR-Paraná.
 
